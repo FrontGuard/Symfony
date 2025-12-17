@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit GroupEntity{% endblock %}
+
+{% block body %}
+    <h1>Edit GroupEntity</h1>
+
+    {{ include('group_entity/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <a href="{{ path('app_group_entity_index') }}">back to list</a>
+
+    {{ include('group_entity/_delete_form.html.twig') }}
+{% endblock %}
