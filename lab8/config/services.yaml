@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../vendor/symfony/dependency-injection/Loader/schema/services.schema.json
+
+parameters:
+
+services:
+    # ================= DEFAULTS =================
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    # ================= AUTOLOAD =================
+    # Підтягує всі сервіси з src/
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+            - '../src/Entity/'
+            - '../src/Kernel.php'
+
+    # ================= API PLATFORM EXTENSIONS =================
+    App\Extension\MessageCollectionExtension:
+        tags:
+            - { name: api_platform.doctrine.orm.query_extension.collection }
+
+    App\Extension\PostCollectionExtension:
+        tags:
+            - { name: api_platform.doctrine.orm.query_extension.collection }
+
+    # ================= API PLATFORM ACTIONS =================
+    # Custom Actions (controllers)
+    App\Action\Post\PublishPostAction:
+        tags: ['controller.service_arguments']
+
+    App\Action\User\ChangeUserRoleAction:
+        tags: ['controller.service_arguments']
