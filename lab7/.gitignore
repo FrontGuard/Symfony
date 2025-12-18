@@ -1,0 +1,75 @@
+### Symfony ###
+/var/
+/var/cache/
+/var/log/
+/var/sessions/
+/vendor/
+/public/bundles/
+
+### Environment files ###
+.env.local
+.env.*.local
+
+### Composer ###
+/composer.phar
+
+### PHP ###
+*.log
+*.cache
+*.tmp
+*.bak
+*.swp
+*.swo
+.phpunit.result.cache
+
+### PHPUnit ###
+/phpunit.xml
+/phpunit.xml.dist
+
+### IDEs ###
+.idea/
+.vscode/
+*.iml
+
+### OS ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Node / Frontend ###
+/node_modules/
+/assets/node_modules/
+/npm-debug.log*
+/yarn-error.log*
+
+### Symfony CLI ###
+.symfony/
+
+### Doctrine ###
+/migrations/*.sql
+
+### Uploads / Media ###
+/public/uploads/
+/public/media/
+
+### Docker ###
+/docker-compose.override.yml
+
+### Generated / Local scripts ###
+*.ps1
+*.sh
+
+### Tests output ###
+/tests/_output/
+
+### Logs ###
+*.log
+
+### Misc ###
+*.zip
+*.tar
+*.tar.gz
+
+###> lexik/jwt-authentication-bundle ###
+/config/jwt/*.pem
+###< lexik/jwt-authentication-bundle ###
